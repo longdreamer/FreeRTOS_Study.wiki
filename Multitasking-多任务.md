@@ -14,4 +14,4 @@
 **多任务处理 vs 并发性**
 
 传统的处理器一次只能执行一个任务，但多任务操作系统通过在任务之间快速切换，可以让每个任务看起来好像是同时执行的。下面的图表显示了三个任务的执行模式。任务名称用颜色编码并写在左手上。时间从左向右移动，有颜色的线显示在任何特定的时间里哪个任务正在执行。上面的图演示了可感知的并发执行模式，下面的图演示了实际的多任务执行。
-![](C:\Users\lfg1sgh\Desktop\FreeRTOS\TaskExecution.png)
+![](https://github.com/longdreamer/MarkdownPic/blob/main/TaskExecution.png)
