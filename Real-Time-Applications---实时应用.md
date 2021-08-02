@@ -55,4 +55,4 @@ _举个例子：_
 1. 控制任务的期限比关键处理任务的期限更严格。
 2. 错过截止日期对控制任务的影响要大于关键处理程序任务。
 
-下一节将演示实时操作系统如何调度这些任务。
+[下一节](https://github.com/longdreamer/FreeRTOS_Study/wiki/Real-Time-Scheduling---%E5%AE%9E%E6%97%B6%E8%B0%83%E5%BA%A6)将演示实时操作系统如何调度这些任务。
