@@ -1,0 +1,9 @@
+每个任务分配一个从0到(configMAX_PRIORITIES - 1)的优先级，其中configMAX_PRIORITIES在FreeRTOSConfig.h中定义。
+
+如果使用的端口实现了端口优化任务选择机制,使用一种计算前导零的指令(用于任务选择一个单指令)和configUSE_PORT_OPTIMISED_TASK_SELECTION FreeRTOSConfig.h设置为1,然后configMAX_PRIORITIES不能高于32。在所有其他情况下，configMAX_PRIORITIES可以取任何合理的值，但出于RAM使用效率的原因，应该保持在实际需要的最小值。
+
+低优先级数字表示低优先级任务。空闲任务的优先级为0 (tskIDLE_PRIORITY)。
+
+FreeRTOS调度器确保处于Ready或Running状态的任务总是优先于处于Ready状态的低优先级任务获得处理器(CPU)时间。换句话说，处于Running状态的任务始终是能够运行的优先级最高的任务。
+
+任何数量的任务都可以共享相同的优先级。如果没有定义configUSE_TIME_SLICING，或者configUSE_TIME_SLICING设置为1，那么具有同等优先级的Ready状态任务将使用时间切片轮循调度方案共享可用的处理时间。
