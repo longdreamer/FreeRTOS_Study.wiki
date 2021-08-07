@@ -20,4 +20,4 @@
 
 目前没有等价于任务挂起状态的协程。
 
-TODO: add state diagram
+![协程状态切换](https://github.com/longdreamer/MarkdownPic/blob/main/co-roution_state.png)
