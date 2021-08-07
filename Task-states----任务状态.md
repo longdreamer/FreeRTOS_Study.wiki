@@ -17,5 +17,5 @@
 
 与处于“阻塞”状态的任务一样，不能选择处于“挂起”状态的任务进入“运行”状态，但处于“挂起”状态的任务不会超时。相反，任务只有在分别通过vTaskSuspend()和xTaskResume() API显式命令进入或退出Suspended状态时才会进入或退出。
 
-[任务切换状态图](https://github.com/longdreamer/MarkdownPic/blob/main/task_state.png)
+![任务状态切换](https://github.com/longdreamer/MarkdownPic/blob/main/task_state.png)
 
